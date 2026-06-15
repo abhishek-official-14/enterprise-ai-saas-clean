@@ -1,0 +1,113 @@
+enterprise-ai-saas-clean
+├─ next-env.d.ts
+├─ next.config.mjs
+├─ package.json
+├─ postcss.config.js
+├─ src
+│  ├─ app
+│  │  ├─ dashboard
+│  │  │  ├─ analytics
+│  │  │  │  └─ page.tsx
+│  │  │  ├─ api
+│  │  │  │  └─ page.tsx
+│  │  │  ├─ billing
+│  │  │  │  └─ page.tsx
+│  │  │  ├─ documents
+│  │  │  │  └─ page.tsx
+│  │  │  ├─ layout.tsx
+│  │  │  ├─ page.tsx
+│  │  │  ├─ settings
+│  │  │  │  └─ page.tsx
+│  │  │  ├─ speech
+│  │  │  │  └─ page.tsx
+│  │  │  ├─ team
+│  │  │  │  └─ page.tsx
+│  │  │  └─ translation
+│  │  │     └─ page.tsx
+│  │  ├─ globals.css
+│  │  ├─ layout.tsx
+│  │  └─ page.tsx
+│  ├─ components
+│  │  ├─ dashboard
+│  │  │  ├─ ApiPlayground.tsx
+│  │  │  ├─ ApiPlayground_dup_163.tsx
+│  │  │  ├─ ChartCard.tsx
+│  │  │  ├─ ChartCard_dup_131.tsx
+│  │  │  ├─ DocumentUpload.tsx
+│  │  │  ├─ DocumentUpload_dup_155.tsx
+│  │  │  ├─ InvoiceTable.tsx
+│  │  │  ├─ InvoiceTable_dup_167.tsx
+│  │  │  ├─ ProjectsList.tsx
+│  │  │  ├─ ProjectsList_dup_139.tsx
+│  │  │  ├─ QuickActions.tsx
+│  │  │  ├─ QuickActions_dup_143.tsx
+│  │  │  ├─ SettingsForms.tsx
+│  │  │  ├─ Sidebar.tsx
+│  │  │  ├─ Sidebar_dup_183.tsx
+│  │  │  ├─ SpeechRecorder.tsx
+│  │  │  ├─ SpeechRecorder_dup_159.tsx
+│  │  │  ├─ StatCard.tsx
+│  │  │  ├─ StatCard_dup_127.tsx
+│  │  │  ├─ TeamMemberCard.tsx
+│  │  │  ├─ TeamMemberCard_dup_171.tsx
+│  │  │  ├─ Topbar.tsx
+│  │  │  ├─ Topbar_dup_187.tsx
+│  │  │  ├─ TranslationHistory.tsx
+│  │  │  ├─ TranslationHistory_dup_135.tsx
+│  │  │  ├─ TranslationPanel.tsx
+│  │  │  ├─ TranslationPanel_dup_151.tsx
+│  │  │  ├─ UsageChart.tsx
+│  │  │  └─ UsageChart_dup_147.tsx
+│  │  ├─ landing
+│  │  │  ├─ CTA.tsx
+│  │  │  ├─ CTA_dup_115.tsx
+│  │  │  ├─ FAQ.tsx
+│  │  │  ├─ FAQ_dup_111.tsx
+│  │  │  ├─ Features.tsx
+│  │  │  ├─ Features_dup_95.tsx
+│  │  │  ├─ Footer.tsx
+│  │  │  ├─ Footer_dup_119.tsx
+│  │  │  ├─ Hero.tsx
+│  │  │  ├─ Hero_dup_79.tsx
+│  │  │  ├─ Navbar.tsx
+│  │  │  ├─ Navbar_dup_75.tsx
+│  │  │  ├─ PricingPreview.tsx
+│  │  │  ├─ PricingPreview_dup_107.tsx
+│  │  │  ├─ ProductsGrid.tsx
+│  │  │  ├─ ProductsGrid_dup_91.tsx
+│  │  │  ├─ Stats.tsx
+│  │  │  ├─ Stats_dup_87.tsx
+│  │  │  ├─ Testimonials.tsx
+│  │  │  ├─ Testimonials_dup_103.tsx
+│  │  │  ├─ TrustedBy.tsx
+│  │  │  ├─ TrustedBy_dup_83.tsx
+│  │  │  ├─ WorldMap.tsx
+│  │  │  └─ WorldMap_dup_99.tsx
+│  │  ├─ shared
+│  │  │  ├─ AnimatedCounter.tsx
+│  │  │  ├─ AnimatedCounter_dup_63.tsx
+│  │  │  ├─ FadeInView.tsx
+│  │  │  ├─ FadeInView_dup_59.tsx
+│  │  │  ├─ GlassCard.tsx
+│  │  │  ├─ GlassCard_dup_51.tsx
+│  │  │  ├─ GradientButton.tsx
+│  │  │  ├─ GradientButton_dup_47.tsx
+│  │  │  ├─ Marquee.tsx
+│  │  │  └─ Marquee_dup_55.tsx
+│  │  └─ ui
+│  │     ├─ badge.tsx
+│  │     ├─ button.tsx
+│  │     ├─ input.tsx
+│  │     └─ switch.tsx
+│  ├─ data
+│  │  ├─ dashboard.ts
+│  │  └─ landing.ts
+│  ├─ hooks
+│  │  ├─ useScrollPosition.ts
+│  │  └─ useScrollPosition_dup_35.ts
+│  ├─ lib
+│  │  └─ utils.ts
+│  └─ types
+│     └─ index.ts
+├─ tailwind.config.ts
+└─ tsconfig.json
